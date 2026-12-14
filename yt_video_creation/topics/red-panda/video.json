@@ -1,0 +1,47 @@
+{
+  "title": "Red panda",
+  "description": "Facts about Red panda from English Wikipedia.",
+  "tags": [
+    "Red panda"
+  ],
+  "scenes": [
+    {
+      "title": "Overview",
+      "text": "The red panda was formally described in\n1825.",
+      "duration": 6,
+      "source": "https://en.wikipedia.org/wiki/Red_panda?oldid=1388526405",
+      "image": "photo-01.jpg",
+      "credit": "Red Panda (24986761703).jpg — Mathias Appel • CC0 https://creativecommons.org/publicdomain/zero/1.0/\nhttps://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg"
+    },
+    {
+      "title": "Description",
+      "text": "The red panda's coat is mainly red or\norange-brown with a black belly and legs.",
+      "duration": 6,
+      "source": "https://en.wikipedia.org/wiki/Red_panda?oldid=1388526405",
+      "image": "photo-02.jpg",
+      "credit": "MC Kleiner Panda.jpg — Christian Mehlführer, User:Chmehl . Edit by Böhringer • CC BY 2.5 https://creativecommons.org/licenses/by/2.5/\nhttps://commons.wikimedia.org/wiki/File:MC_Kleiner_Panda.jpg"
+    },
+    {
+      "title": "Distribution and habitat",
+      "text": "In Nepal, it lives in six protected area\ncomplexes within the Eastern Himalayan\nbroadleaf forests ecoregion.",
+      "duration": 6,
+      "source": "https://en.wikipedia.org/wiki/Red_panda?oldid=1388526405",
+      "image": "photo-03.jpg",
+      "credit": "Red Panda at Neora Valley National Park West Bengal India 2012.jpg — Soumyadeep Chatterjee . from Kolkata, India • CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/\nhttps://commons.wikimedia.org/wiki/File:Red_Panda_at_Neora_Valley_National_Park_West_Bengal_India_2012.jpg"
+    },
+    {
+      "title": "Behaviour and ecology",
+      "text": "The red panda appears to be both\nnocturnal and crepuscular, sleeping\nintermittently at night.",
+      "duration": 6,
+      "source": "https://en.wikipedia.org/wiki/Red_panda?oldid=1388526405",
+      "image": "photo-04.jpg",
+      "credit": "Tiergarten Schoenbrunn Kleiner Panda 2.jpg — Aconcagua • CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/\nhttps://commons.wikimedia.org/wiki/File:Tiergarten_Schoenbrunn_Kleiner_Panda_2.jpg"
+    },
+    {
+      "title": "Threats",
+      "text": "Vehicular traffic is a significant\nbarrier to red panda movement between\nhabitat patches.",
+      "duration": 6,
+      "source": "https://en.wikipedia.org/wiki/Red_panda?oldid=1388526405"
+    }
+  ]
+}

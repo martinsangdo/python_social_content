@@ -1,3 +1,21 @@
+# Generate a video project from a topic
+
+Use the renderer dependencies below plus Requests and Beautiful Soup. No API key is required.
+
+    python3 -m pip install requests beautifulsoup4
+    python3 research.py "Red panda"
+    python3 video.py topics/red-panda/video.json
+
+The first script sends the topic to English Wikipedia and checks article photos on Wikimedia Commons. It writes video.json, downloaded JPEGs and credits.txt into a new directory under topics. The second script renders video.mp4 there. Existing project directories are preserved. For example, the Red panda example is already included, so use a fresh output name to research it again.
+
+    python3 research.py "Red panda" --scenes 4 -o topics/red-panda-new
+
+Choose a specific encyclopedia subject. The script selects up to five short sentences by default (1–10 with --scenes) from one English article, preferring different sections. It does not independently verify claims, calculate rankings or search news. Check the matched article, wording and context. Edit the JSON before rendering if needed.
+
+The script checks up to 40 article-linked Commons JPEGs for photographic metadata and an explicit CC0, CC BY or CC BY-SA license. Photos are matched by article section. Some scenes may have no photo. Metadata cannot guarantee authenticity, subject match or rights clearance. Check each linked source and license before publishing. Include credits.txt in the description, note any additional edits, and follow ShareAlike terms for adaptations. See [Commons reuse guidance](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia).
+
+Run python3 -m unittest test_research test_video test_video_common for offline checks.
+
 # Make an animated video from JSON
 
 Use Python 3.10+, Pillow, NumPy, FFmpeg on PATH and the macOS Arial Bold font. From this directory run
