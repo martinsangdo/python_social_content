@@ -1,0 +1,23 @@
+{
+  "title": "A 30-minute focus session",
+  "description": "An example routine for completing one small task.",
+  "tags": ["planning", "focus"],
+  "accent": "#68DFBE",
+  "music": true,
+  "scenes": [
+    {"title": "Choose one task", "text": "Write down what finished looks like.", "value": 2, "suffix": " min"},
+    {"title": "Make room for focus", "text": "Mute notifications. Close unrelated tabs."},
+    {"title": "Work on the task", "text": "Save new ideas for later.", "value": 25, "suffix": " min"},
+    {"title": "Leave a note", "text": "What changed? What comes next?", "value": 3, "suffix": " min"},
+    {
+      "title": "Your 30 minutes",
+      "duration": 6,
+      "suffix": " min",
+      "bars": [
+        {"label": "Plan", "value": 2},
+        {"label": "Focus", "value": 25},
+        {"label": "Review", "value": 3}
+      ]
+    }
+  ]
+}

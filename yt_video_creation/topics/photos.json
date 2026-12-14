@@ -1,0 +1,31 @@
+{
+  "title": "Two auction records",
+  "description": "Selected auction prices in millions of US dollars. Photos illustrate the models.",
+  "music": false,
+  "scenes": [
+    {
+      "title": "Mercedes-Benz",
+      "image": "../assets/9.jpg",
+      "text": "300 SLR Uhlenhaut Coupé",
+      "value": 142.77, "prefix": "$", "suffix": "M", "decimals": 2,
+      "source": "https://www.guinnessworldrecords.com/world-records/117963-most-expensive-car-sold-at-auction",
+      "credit": "Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SLR_Uhlenhaut-Coupe_IMG_0874.jpg"
+    },
+    {
+      "title": "McLaren",
+      "image": "../brand_photos/McLaren.jpg",
+      "text": "F1 GTR",
+      "value": 34.66, "prefix": "$", "suffix": "M", "decimals": 2,
+      "source": "https://hypercars.io/guides/most-expensive-mclaren",
+      "credit": "Edvvc, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1995_McLaren_F1_GTR_(20195044452).jpg"
+    },
+    {
+      "title": "Price comparison",
+      "prefix": "$", "suffix": "M", "decimals": 2,
+      "bars": [
+        {"label": "Mercedes-Benz", "value": 142.77},
+        {"label": "McLaren", "value": 34.66}
+      ]
+    }
+  ]
+}
