@@ -211,3 +211,7 @@ __marimo__/
 .prompt
 secret_files
 *token.json
+
+/yt_video_creation/assets
+/yt_video_creation/audio
+/yt_video_creation/v2
